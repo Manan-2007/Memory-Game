@@ -4,12 +4,6 @@
 
 ---
 
-## 📸 Preview
-
-![Memory Game Screenshot](memory_game_preview_1779796861121.png)
-
----
-
 ## 🎮 How to Play
 
 1. **Click "Start Game"** on the welcome screen.
@@ -216,19 +210,6 @@ Or simply drag `index.html` into any modern browser.
 
 ---
 
-## 🌐 Browser Compatibility
-
-Works in all modern browsers that support CSS 3D transforms and ES6+:
-
-| Browser | Supported |
-|---|---|
-| Chrome 60+ | ✅ |
-| Firefox 60+ | ✅ |
-| Safari 12+ | ✅ |
-| Edge 79+ | ✅ |
-
----
-
 ## 📁 Key Variables & Functions Reference
 
 | Name | Type | Purpose |
@@ -252,5 +233,3 @@ Works in all modern browsers that support CSS 3D transforms and ES6+:
 **Manan** — Built as part of a personal collection of refined JavaScript projects (2021–2023).
 
 ---
-
-*Happy matching! 🃏*
